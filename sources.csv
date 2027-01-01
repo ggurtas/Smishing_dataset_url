@@ -1,0 +1,200 @@
+﻿id,label,source_type,source,url
+1,smishing,Quoted from a news site or forum,ahaber.com.tr,https://www.ahaber.com.tr/yasam/2023/11/30/sms-kargo-dolandiriciligi-nedir-gelen-linke-tiklarsan-ne-olur-sabah-610da-gelen-b050-sms-kodu-ne-anlama-geliyor
+2,smishing,Quoted from a news site or forum,ozgurkocaeli.com.tr,https://www.ozgurkocaeli.com.tr/haber/18406886/telefonunuza-o-viruslu-mesaj-geldiyse-linki-tiklamayin
+3,smishing,Quoted from a news site or forum,kizlarsoruyor.com,https://www.kizlarsoruyor.com/alisveris-hediyeler/q22897596-kargo-siparisi-vermedim-bu-mesaji-atan-dolandirici-mi
+4,smishing,Quoted from a news site or forum,konyagundem.com,https://konyagundem.com/asayis/kargonuz-teslim-edilemedi-47450h
+5,smishing,Quoted from a news site or forum,takvim.com.tr,https://www.takvim.com.tr/guncel/2014/09/02/telefonunuza-gelen-bu-mesaja-dikkat
+7,smishing,Quoted from a news site or forum,haberturk.com,https://www.haberturk.com/kargo-firmalari-adina-sahte-mesaj-tuzagi-kisisel-bilgileriniz-tehlikede-3790630-teknoloji
+19,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/trendyol-express-sahte-kargo-smsi-ve-musteri-guvenligi-icin-acil-onlem-talebi
+20,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/kargo-ismi-kullanilarak-gonderilen-sahte-sms-bildirimi
+21,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/yurtici-kargo-sahte-mesaj-uyarisi-musteri-bilgilendirmesinin-guclendirilmesi-gerekiyor
+22,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/adima-izinsiz-kargo-kabulu-bildirimi-ve-guvenlik-talebi
+23,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/aras-kargodan-sahte-gonderi-bildirimi-ve-kisisel-veri-kullanimi-endisesi
+24,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/sahte-siparis-teslimati-mesaji-icin-acil-inceleme-ve-engelleme-talebi
+25,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/asilsiz-mesaj-gelmesi-85
+26,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/yurtici-kargo-adli-supheli-sms-ve-numara-engelleme-talebi
+27,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/yurtici-kargo-adina-gonderilen-sahte-sms-ve-kisisel-bilgi-talebi
+28,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/yurtici-kargo-adina-gonderilen-sahte-smse-karsi-bilgilendirme-ve-onlem-talebi
+29,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/sahte-sms-ve-taklit-yurtici-kargo-web-sayfasi-guvenlik-riski
+104,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/sahte-avukat-ofisi-smsi-kisisel-bilgileri-izinsiz-kullanarak-magduriyet-yaratiyor
+105,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/s-danismanliktan-gelen-yaniltici-sms-ve-kisisel-verilerimin-izinsiz-kullanimi
+106,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/yaniltici-sms-ve-kisisel-veri-ihlali-sikayeti-1
+107,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/yaniltici-sms-ile-kisisel-veri-guvenligi-endisesi
+108,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/sorumluluk-kabul-etmiyorum-303
+109,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/hukuk-burosu-sikayeti-302
+110,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/borcum-icra-takibim-veya-davam-bulunmamakta-ama-sms-geliyor
+111,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/hukuk-burosu-sikayeti-246
+112,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/dava-icra-sms-gelen-asilsiz-mesaj-3
+113,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/hukuk-burosu-sikayeti-230
+114,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/adima-acilmis-sahte-dava-dosyasi-hakkinda-yaniltici-sms-gonderilmesi-ve-hukuki-islem-talebi
+115,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/asilsiz-mesaj-gelmesi-51
+116,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/adima-gelen-sahte-ceza-mesaji-1
+117,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/asilsiz-mesaj-gelmesi-39
+118,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/adima-gelen-sahte-ceza-mesaji-ve-sorumluluk-reddi
+119,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/02129081724/hukuk-burosu-adiyla-gelen-yaniltici-mesaj-hakkinda-sikayetim-var
+120,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/02329080620/guvenimi-sarsan-supheli-mesajlar-hakkinda-sikayetim-var
+121,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/02329080175/bilinmeyen-numara-uzerinden-hukuki-surec-mesaji-ile-rahatsiz-edilme
+122,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/02129080851/bilinmeyen-hukuk-burosundan-supheli-sms-ve-kisisel-bilgi-guvenligi-endisesi
+123,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/02129080344/izinsiz-dava-bildirimi-ve-kisisel-verilerin-kullanimi
+124,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/02129080344/yaniltici-dava-smsi-ve-kisisel-bilgilerimin-korunmasi-icin-itiraz
+125,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/02129080344/sahte-hukuk-smsiyle-yaniltici-dava-bildirimi
+126,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/02129080347/sahte-dava-smsleriyle-korkutulma
+127,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/02129080347/sahte-dava-bildirimi-gonderilmesi-ve-vatandaslarin-korkutulmasi
+128,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/uyap-uzerinden-trafik-cezasi-itirazi-sonrasi-gelen-sahte-sms-ve-kisisel-veri-guvenligi-endisesi
+129,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/kisisel-verilerin-izinsiz-kullanimi-ve-yaniltici-sms-bildirimi-2
+130,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/sikayet-ediyorum-benim-boyle-bir-dosyam-yok-video
+131,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/aktas-hukuktan-yanlis-dosya-bildirimi-ve-kisisel-veri-ihlali
+132,ham,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/aydoganlar-avm-avukati-tarafindan-gerceklesen-tehdit-kisisel-bilgi-paylasimi-ve-is-kaybi
+133,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/ruya-hukuk-burosu-adina-gonderilen-sahte-sms-ve-kisisel-veri-endisesi
+134,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/ruya-hukuk-burosu-taklit-sms-ve-kisisel-veri-riski
+135,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/kisisel-verilerimin-izinsiz-kullanilmasi-ve-sahte-hukuki-sms-sikayeti
+136,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/hukuktan-sahte-dava-ve-odeme-talebiyle-16-bin-tl-kayip
+137,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/sahte-hukuk-burosu-smsi-aldim-ve-gonderilmesini-durdurun
+138,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/sahte-hukuk-burosu-smsiyle-gelen-tehdit-ve-endise
+139,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/soylu-hukuktan-sahte-borc-iddiasi-ve-hakaret
+140,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/asilsiz-sms-gelmesi-45
+141,ham,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/arabuluculuk-burosu-sikayeti-5
+142,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/hukuk-tarafindan-mesaj-gelmesi-1
+143,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/kisisel-verilerin-izinsiz-kullanimi-ve-sahte-tebligat-aramasi
+144,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/hukuk-burosu-sikayeti-392
+145,ham,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/yanlis-arabuluculuk-dosyasi-ve-kisisel-veri-ihlali
+146,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/yaniltma-amacli-gelen-sms-1
+147,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/sahte-hukuk-burosu-mesaji-ile-yuksek-borc-iddiasi-ve-psikolojik-baski
+148,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/mesaj-hem-hile-suphesi-tasimakta-hem-de-tehditkar-bir-uslup-icermektedir
+149,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/hukuk-burosu-sikayeti-291
+150,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/kisisel-verilerimin-izinsiz-kullanimi-ve-yaniltici-arabuluculuk-smsleri
+151,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/arabuluculukten-gelen-sahte-yasal-sure-smsi
+152,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/hukuk-burosu-sikayeti-281
+153,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/arabuluculuk-burosu-sikayeti-2
+154,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/izinsiz-dosya-acilmasi-ve-sms-bildirimi-hakkinda-sikayet
+155,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/sahte-hukuk-burosu-smsi-kisisel-verilerime-ulasildigini-gosteriyor
+156,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/hukuk-burosu-sikayeti-241
+157,ham,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/iznim-olmadan-telefonuma-gelen-arabuluculuk-mesaji
+158,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/asilsiz-sms-ve-kisisel-veri-ihlali
+159,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/yaniltici-sms-ve-whatsapp-aramalariyla-haksiz-borc-iddialarina-sikayet
+160,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/yaniltici-hukuk-burosu-mesaji-gonderildi
+161,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/kisisel-verilerin-kullanildigi-sahte-dava-tehdidi-ve-35-bin-tl-talebi
+162,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/aven-hukuk-taklidi-yaniltici-borc-takibi-smsi-sikayetim
+163,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/yaniltici-sms-ve-sorusturma-talebi
+164,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/rehinlesim-prodan-sahte-hukuk-burosu-smsi-ile-korkutma-ve-para-talebi
+165,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/hukuk-burosundan-gelen-ilgisiz-dosya-smsi-nedeniyle-kisisel-veri-ihlali-sikayeti
+166,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/hgs-borc-iddiasi-iceren-sahte-sms-ve-avukat-tehdidi
+167,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/gerceklesmemis-otoyol-gecisi-icin-sahte-sms-sikayeti
+168,ham,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/izinsiz-kargo-bildirimi-ve-kisisel-veri-guvenligi-endisesi-1
+169,smishing,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/hukuk-burosu-ismi-kullanilarak-gonderilen-yaniltici-sms-ve-veri-guvenligi-talebi
+188,ham,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/turkcell/turkcellden-gelen-sahte-mahkeme-smsi-ve-kisisel-veri-guvenligi-endisesi
+189,ham,Quoted from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/dava-icra-sms-dolandiriciligi-yanlis-mahkeme-mesaji-ve-kimlik-bilgisi-guvenligi-endisesi
+190,ham,Quoted from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/7106/2021-358
+191,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/ptt-kargo-taklitcisi-tarafindan-adres-bilgisi-talebi-ve-guvenlik-istegi
+192,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/turuncu-kozmetikten-izin-almadan-karsi-odemeli-gonderim-ve-siparis-iptali
+193,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/sahte-ptt-telefon-aramasiyla-haksiz-borc-talebi-ve-tehditci-uslup
+194,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/adima-izinsiz-kargo-kabulu-bildirimi-ve-guvenlik-talebi
+195,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/1500-tl-odeme-talep-ettiler
+196,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/teslim-edilmeyen-urun-icin-haksiz-borc-ve-icra-tehdidi-1
+197,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/trendyol-express-sahte-kargo-smsi-ve-musteri-guvenligi-icin-acil-onlem-talebi
+198,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/yapilan-sahte-whatsapp-cagrisi-hakkinda-aciklama-talebi
+199,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/izinsiz-ptt-kargo-kimligi-kullanimi-ve-sahte-mesaj-uyarisi
+200,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/ptt-taklidi-telefon-aramasi-uzerine-inceleme-ve-uyari-talebi
+201,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/ilgim-olmayan-sms-6
+202,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/sahte-ptt-mesaji-ve-para-talebi-telefon-aramalari
+203,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/epttavm-markasini-taklit-eden-sahte-odeme-sayfasi-kullanicilari-aldatiyor
+204,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/nissan-opsiyon-ucreti-odendi-sahte-kimlikli-kisiler-iletisimi-kesip-arac-teslim-etmedi
+205,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/kahve-dunyasi-adi-kullanan-sahte-noel-hediyesi-anketine-acil-uyari-ve-mudahale-talebi
+206,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/sahibinden-taklidiyle-gerceklesen-sahte-odeme-ve-musteri-magduriyeti
+207,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/file-market-sahte-reklami-nedeniyle-122400-tl-kayip-ve-banka-guvenlik-sorunu
+208,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/sahte-sahibinden-ilani-ve-eft-odemesi-sonrasi-iade-talebi
+209,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/sahibindencom-taklit-guvenli-odeme-sistemi-uzerinden-16-bin-tl-kayip
+210,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/sahte-musteri-temsilcisi-ile-9000-tl-kasko-ucreti-talebi-ve-sahibinden-guvenlik-acigi
+211,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/sahte-getmobil-odeme-linki-uzerinden-3000-tl-kayip-ve-iade-talebi
+212,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/fortnite-hesabi-satisinda-kredi-cekme-zorlamasi-ve-hakaret-iceren-musteri-temsilcisi
+213,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/gardrops-sahte-sitesi-uzerinden-telefon-siparisi-icin-yaniltici-odeme-talimati
+214,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/sahte-odeme-talebiyle-sahibindencom-taklidi-cagrisina-dikkat
+215,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/sahte-sahibindencom-sitesi-uzerinden-43830-tl-odeme-ve-geri-iade-talebi
+216,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/hicret-kuruyemisten-siparis-gonderilmedi-ve-odeme-geri-odenmedi
+217,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/mhrs-yonlendirmesindeki-guvenlik-acigi-ve-43999-tl-haksiz-cekimin-iadesi-talebi
+218,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/iade-edilmemis-5920-tllik-siparis-ve-bilgilendirme-eksikligi
+219,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/sahte-cicek-sitesiyle-whatsapp-uzerinden-yaniltici-odeme-talebi
+220,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/babyliss-turkiye-sitesinde-siparis-teslim-edilmemesi-ve-geri-odeme-talebi
+221,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/whatsapp-uzerinden-sahte-odeme-talebi-ve-iade-sorunu
+222,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/avis-taklidi-whatsapp-uzerinden-19000-tl-odeme-ve-sahte-rezervasyon-sikayeti
+223,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/0212-655-22-44-numarali-telefondan-gelen-mesaj-sahtedir-video
+224,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/yaniltmak-icin-arabuluculuk-smsi-gonderiyor-video
+225,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/izinsiz-sms-gonderimi-ve-kisisel-verilerin-gizliligi-ihlali-1
+226,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/ruya-hukuk-burosu-adina-gonderilen-sahte-tebligat-ve-haksiz-tehdit
+227,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/hukuk-burosu-mesaji-ve-engelleme-talebi
+228,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/adima-bilgi-icermeyen-dava-smsleri-ve-kisisel-verilerin-izinsiz-kullanimi
+229,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/hukuk-burosu-taklidiyle-kisisel-bilgi-kullanarak-sahte-adli-sicil-ucreti-talebi
+230,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/kisisel-verilerimin-yetkisiz-kullanimi-ve-supheli-hukuk-burosu-smsi
+231,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/kisisel-bilgileri-kullanarak-gonderilen-yaniltici-sms-ve-veri-koruma-talebi
+232,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/hukuk-burosu-adini-kullanan-sahte-smslerde-icra-tehdidi
+233,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/avukatlik-burosundan-gelen-haksiz-borc-ve-icra-tehdidi
+234,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/kisisel-verilerin-kullanildigi-sahte-ceza-smsine-karsi-sikayet
+235,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/avukat-taklidiyle-gerceklesen-tehditli-odeme-talebi-telefonlari
+236,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/danismanlik-ismiyle-gonderilen-sahte-mahkeme-bildirimi-ve-kisisel-bilgi-sizmasi
+237,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/ptt-tebligati-bahaneli-sahte-telefon-aramalariyla-icra-tehdidi
+238,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/sahte-hukuk-burosu-iddialariyla-gercek-olmayan-icra-tehdidi-ve-odeme-zorlamasi
+239,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/sahte-uzlasma-avukatlari-tarafindan-telefon-cagrilari-ve-dava-tehdidi-sikayeti
+240,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/avukat-kiligina-giren-kisiden-para-talebi-ve-hukuki-baski
+241,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/avukat-kimliginde-sahte-icra-smsine-karsi-arastirma-ve-onlem-talebi
+242,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/caglayan-adliyesi-gorevlisi-kimligiyle-sahte-telefon-aramasi-ve-odeme-talebi
+243,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/sahte-avukat-tehdidiyle-icra-ve-hapis-korkusuna-maruz-kalan-musteri
+244,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/sahte-siber-suc-dosyasi-bildirimi-ve-gercek-olmayan-60-bin-tl-talebi
+245,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/yaniltici-hukuk-smsi-ve-kisisel-bilgi-ihlali
+246,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/ptt-ve-sgk-isimli-sahte-telefon-aramalari-sikayet-edildi
+247,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/hukuk-burosundan-gelen-sahte-icra-smsi-ve-kisisel-bilgilerin-izinsiz-kullanimi
+248,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/sahte-hukuki-sms-ve-kisisel-bilgi-guvenligi-endisesi
+249,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/sms-ile-yasal-islem-tehdidi-ve-baski-iceren-sahte-hukuk-burosu-sikayeti
+250,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/avukat-kiligina-giren-kisiden-gelen-sahte-hukuki-tehdit
+251,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/ptt-ve-avukat-kimliginde-sahte-telefon-aramalari-uyarisi
+252,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/sahte-sms-ve-taklit-yurtici-kargo-web-sayfasi-guvenlik-riski
+253,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/sahte-web-sitesi-dolandiriciligi/sahte-186-aramasiyla-ges-odeme-talebi-ve-ses-kayit-tehdidi
+254,ham,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/uyap-taklitli-sms-ile-vatandaslarin-guveni-sarsildi
+255,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/sahte-avukat-smsleriyle-odeme-talebi-ve-yetkili-mudahale-geregi
+256,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/sahte-avukat-tarafindan-gelen-tehdit-mesajlari
+257,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/ilke-avukatlik-ofisinden-sahte-sms-ile-48000-tl-odeme-talebi-ve-kisisel-veri-ihlali
+258,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/aven-hukuk-burosundan-yaniltici-borc-iddiasi-ve-sikinti-yaratan-aramalar
+259,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/sahte-dava-uyarisi-iceren-sms-ve-whatsapp-mesaji
+260,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/avukatlik-burosundan-gelen-belirsiz-sms-ve-telefon-numaramin-kullanimi-hakkinda-aciklama-talebi
+261,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/supheli-sms-hemen-incelensin-ve-engellensin
+262,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/danismanlik-firmasindan-gelen-korkutucu-smse-itiraz-ve-sorusturma-talebi
+263,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/kisisel-ve-tapu-bilgilerine-izinsiz-erisim-ve-sms-bildirimi-hakkinda-aciklama-talebi
+264,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/icra-baskisi-yapan-hukuki-tehdit-sms-ve-odenen-4000-tlnin-iadesi
+265,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/kgm-adina-gonderilen-sahte-sms-ve-tehditkar-odeme-uyarisi
+266,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/avukat-ismiyle-gonderilen-sahte-sms-ve-haciz-tehdidi
+267,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/avukat-adi-kullanilarak-gonderilen-sahte-sms-sikayeti
+268,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/yalan-beyanla-insanlari-korkutmaya-calisiyorlar
+269,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/icra-ihalesi-bilgileri-sizdirildi-ve-sahte-iban-ile-odeme-talebi
+270,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/whatsapp-uzerinden-gelen-sahte-icra-talebi-ve-kisisel-veri-ihlali
+271,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/kisisel-verilerimin-yetkisiz-kullanimi-ve-sahte-arabulucu-iddiasi
+272,ham,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/hukuk-burosu-tarafindan-tehdit-ve-korkutma-aramalari-ve-whatsapp-mesajlari
+273,smishing,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/kargo-sms-dolandiriciligi/yurtici-kargoyu-taklit-eden-sahte-mesaj-ve-guvenlik-uyarisi
+274,ham,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/fuzul-ev/uyari-ve-bilgilendirme-yapilmadan-icra-takibi-baslatildi
+275,ham,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/dava-icra-sms-dolandiriciligi/arabuluculuk-smsi-supheli-engellenmesi-ve-incelenmesi-talebi
+276,ham,Generated from a complaint,Şikayetvar,https://www.sikayetvar.com/akbank/aksigortanin-haksiz-dask-yenilemesi-ve-icra-takibi-durdurulmali
+277,ham,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/7596/2023-78
+278,ham,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/7600/2023-437
+279,ham,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/6928/2021-115
+280,ham,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/6917/2021-111
+281,ham,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/6778/2020-429
+282,ham,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/6697/2020-26
+283,ham,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/5497/2019-166
+284,ham,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/5494/2019-159
+285,ham,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/7565/2022-545
+286,ham,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/7263/2021-1104
+287,ham,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/7013/2020-201
+288,ham,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/8882/2024-1350
+289,ham,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/6927/2020-608
+290,ham,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/6700/2020-32
+291,ham,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/8842/2023-1787
+292,ham,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/6955/2020-755
+293,spam,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/8887/2026-1183
+294,spam,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/7557/2022-107
+295,spam,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/7585/2022-902
+296,spam,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/7152/2021-1210
+297,spam,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/7268/2021-1153
+298,spam,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/7116/2021-545
+299,spam,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/7587/2022-923
+300,spam,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/6920/2021-84
+301,spam,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/6832/2020-691
+302,spam,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/6711/2019-297
+303,spam,Generated from a KVKK decision,KVKK,https://www.kvkk.gov.tr/Icerik/6718/2020-67
